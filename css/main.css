@@ -1,0 +1,2124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --my-font: "Almendra", serif;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+UL LI{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+img{
+padding: 0;
+margin: 0;
+}
+/* /================================/ */
+/* st hero section */
+
+.hero {
+height: 90vh;
+height: 1017px;
+background: url(../imgs/images/home_3_bg.jpg) center no-repeat;
+background-size: cover;
+background-position: top center;
+display: flex;
+flex-direction: column;
+/* align-items: center; */
+}
+.hero nav{
+display: flex;
+justify-content: space-around;
+align-items: center;
+border-bottom: 1px solid rgba(255, 255, 255, 0.137);
+height: 140px;
+width: 100%;
+}
+.hero h1{
+/* font-family: var(--my-font); */
+    font-family: "Almendra", serif;
+  font-weight: 400;
+  font-style: normal;
+    font-size: 130px;
+    color: white;
+    margin-left: 100px;
+    position: relative;
+    top: -60px;
+    width: 50%;
+    /* font-weight: normal; */
+}
+.hero nav .logo{
+    width: 120px;
+    height: 160px;
+    margin-left: 30px;
+    z-index: 1000;
+}
+.hero nav .logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1000;
+}
+.hero nav ul {
+    display: flex;
+    gap: 20px;
+}
+.hero nav ul li{
+    position: relative;
+    margin-right: 20px;
+    transform: translateX(-50%);
+}
+.hero .gallerrry div div img {
+padding: 0;
+margin: 0;
+}
+.hero .gallerrry div img {
+padding: 0;
+margin: 0;
+}
+.hero .gallerrry >div{
+    z-index: 2;
+
+}
+.hero .gallerrry div div{
+overflow: hidden;
+}
+.hero .gallerrry div{
+overflow: hidden;
+}
+.hero .gallerrry {
+    position: relative;
+    top: -70px;
+    display:flex ;
+    justify-content: center;
+    width: 97%;
+    margin: 0 auto;
+}
+.hero .gallerrry> div:first-child{
+    position: relative;
+    overflow: hidden;
+}
+.hero .gallerrry> div:first-child img{
+    width: 380px;
+    height: 630px;
+    transition: 0.4s ease-in;
+}
+.hero .gallerrry> div:first-child::after{
+    content: "Awesome Sweets ";
+    position: absolute;
+    top: 78%;
+    left: 10px;
+    width: 70px;
+color: white;
+font-size: 35px;
+font-weight: 700;
+}
+.hero .gallerrry> div:first-child:hover img{
+    transform: scale(1.2);
+}
+.hero .gallerrry .text.nonee1{
+    display: none;
+}
+.hero .gallerrry> div:nth-last-of-type(2){
+    position: relative;
+    overflow: hidden;
+}
+.hero .gallerrry> div:nth-of-type(2) img{
+   padding: 0;
+   margin: 0;
+   width: 470px;
+   transition: .6s ease-in;
+}
+.hero .gallerrry> div:nth-of-type(2)::after{
+    content: "Organic food";
+    position: absolute;
+    top: 25%;
+    left: 10px;
+    width: 70px;
+   color: white;
+   font-size: 35px;
+  font-weight: 700;
+}
+.hero .gallerrry> div:nth-of-type(2):hover img{
+transform: scale(1.2);
+}
+
+.hero .gallerrry> div:nth-of-type(2) .text{
+    /* display: inline-block; */
+    display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+/* background-color: brown; */
+height:  200px;
+color: yellow;
+}
+.hero .gallerrry> div:nth-of-type(2) .text b{
+    font-weight: 900;
+    font-size: 28px;
+    transform: translateX(-35px);
+}
+.hero .gallerrry> div:nth-of-type(2) .text span{
+    font-weight: normal;
+    font-size: 25px;
+    letter-spacing: 3px;
+    line-height: 30px;
+}
+.hero .gallerrry> div:nth-of-type(3) .divone {
+    padding: 0;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+}
+.hero .gallerrry> div:nth-of-type(3) .divone:hover .imgone{
+    transform: scale(1.2);
+}
+.hero .gallerrry> div:nth-of-type(3) .imgone{
+   padding: 0;
+   margin: 0;
+   width: 450px;
+   height: 314px;
+   transition: .6s ease-in;
+   display: block;
+}
+.hero .gallerrry> div:nth-of-type(3) .divone::after{
+    content: "TASTY MEAT";
+     position: absolute;
+    top: 60%;
+    left: 10px;
+    width: 70px;
+   color: white;
+   font-size: 35px;
+  font-weight: 700;
+}
+.hero .gallerrry > div:nth-of-type(3)  .imgtwo{
+    display: block;
+    width: 450px;
+    height: 317px;
+    padding: 0;
+    margin: 0;
+     transition: .6s ease-in;
+}
+.hero .gallerrry> div:nth-of-type(3) .divtwo {
+    /* padding: 0;
+    margin: 0; */
+    position: relative;
+    overflow: hidden;
+    /* border: 2px solid rgb(193, 238, 59); */
+}
+.hero .gallerrry> div:nth-of-type(3) .divtwo::after{
+    content: "Juicy Fruits";
+     position: absolute;
+    top: 60%;
+    left: 10px;
+    width: 70px;
+   color: white;
+   font-size: 35px;
+  font-weight: 700;
+}
+.hero .gallerrry> div:nth-of-type(3) .divtwo:hover .imgtwo{
+    transform: scale(1.2);
+}
+.hero nav ul li a {
+   color: white;
+}
+.hero nav ul li a i {
+   color: yellow;
+}
+.hero button{
+    display: inline-block;
+    width: 150px ;
+    height: 45px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.hero button:hover{
+background-color: yellow;
+
+}
+.hero .gallerrry::after{
+    content: "";
+    width: 100vw;
+    height: 90%;
+    background-color: white;
+    position: absolute;
+    top: 40px;
+    left: 0;
+clip-path: polygon(100% 0, 0% 100%, 100% 100%);
+z-index: 0;
+}
+.li-one{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #3e3b3b;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 10px 20px;
+    /* transform: translateX(-20px); */
+    z-index: 2000;
+    visibility: hidden;
+}
+.hero ul li:hover .li-one{
+visibility: visible;
+}
+.hero nav .li-one a:hover{
+color: yellow;
+}
+.mobile-menue{
+display: none;
+font-size: 25px;
+color: white;
+cursor: pointer;
+}
+.mobilemenuebody{
+position: absolute; 
+top: 100%;
+left: 0;
+background:url("../imgs/images/bg_2.jpg") center no-repeat;
+background-size: cover;
+width: 100%;
+z-index: 1000;
+border: 2px solid white;
+display: none;
+}
+.mobilemenuebody a{ 
+    color: white;
+    font-size: 18px;
+    padding: 5px ;
+}
+.mobile-link .mobiledropdown {
+padding: 5px 20px;
+display: none; 
+}
+.mobile-link .mobiledropdown a{
+    color: yellow;
+}
+.mobilemenuebody .mobile-link> a:hover{ 
+background-color: rgba(128, 128, 128, 0.499);
+height: 40px;
+padding: 10px 5px;
+color: yellow;
+border-radius: 10px;
+}
+/* ====================(start media)====================== */
+@media  (max-width:990px) {
+.hero {
+height: 900px;
+}    
+.hero nav {
+height: 100px;
+display: flex;
+justify-content: space-between;
+padding: 0 15%;
+position: relative;
+}
+.hero nav .logo {
+width: 80px;
+height: 100px;
+}
+.hero .gallerrry {
+position: relative;
+top: -50px;
+}
+.hero nav ul {
+display: none;
+}
+.hero nav > button {
+ display: none;
+}
+.hero h1 {
+position: relative;
+top: -20px;
+}
+.mobile-menue{
+    display: block;
+    height: 100%;
+    display: flex;
+    align-items: center;
+
+}
+.mobile-menue:hover .mobilemenuebody{
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+.mobilemenuebody .mobile-link > a{ 
+    color: white;
+    font-size: 18px;
+   display: flex;
+}
+.mobilemenuebody  .mobile-link:hover .mobiledropdown {
+    display: flex;
+    flex-direction: column;
+}
+.hero .gallerrry> div:nth-of-type(2) img {
+width: 400px;
+}
+.hero .gallerrry> div:first-child img {
+    width: 340px;
+    height: 590px;
+}
+.hero .gallerrry> div:nth-of-type(3) .imgone {
+    padding: 0;
+    margin: 0;
+    width: 350px;
+    height: 266px;
+}
+.hero .gallerrry > div:nth-of-type(3) .imgtwo {
+    width: 350px;
+    height: 317px;
+}
+}
+@media (max-width:809px) {
+.hero nav {
+ display: flex;
+ justify-content: space-between;
+ padding: 0 3%;
+}
+}
+@media  (max-width:760px){
+ .hero .gallerrry{
+    margin-top: 130px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.hero .gallerrry .div{
+    width: 50%;
+}
+.hero .gallerrry div .text.nonee2{
+    display: none;
+}
+.hero .gallerrry .text.nonee1{
+    display: flex;
+    color: yellow;
+    position: relative;
+    left:-440px ;
+    top: 30px;
+    font-weight: 900;
+    font-size: 20px;
+}
+.hero  .gallerrry> div:nth-of-type(3){
+position: relative;
+left: 263px;
+top: -328px;
+}
+.hero  .gallerrry> div:nth-of-type(3) .divone img{
+    width: 400px;
+}
+.hero  .gallerrry> div:nth-of-type(3) .divtwo img{
+    width: 400px;
+}
+.hero .gallerrry> div:nth-of-type(2)::after{
+content: "Organic food";
+position: absolute;
+top: 15%;
+left: 350px;
+width: 70px;
+ color: white;
+font-size: 35px;
+font-weight: 700;
+}
+}
+@media (max-width:480px) {
+.hero h1{
+   font-size: 90px; 
+}
+.hero {
+    height: 700px;
+}
+.hero .gallerrry{
+    margin-top: 130px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.hero .gallerrry  div{
+    width: 97%;
+    overflow: hidden;
+}
+.hero .gallerrry> div:first-child{
+    position: relative;
+    overflow: hidden;
+}
+.hero .gallerrry > div:first-of-type img{
+   width: 100%; 
+   height: auto;
+   transition: .6s ease-in;
+    padding: 0;
+    margin: 0;
+}
+.hero .gallerrry> div:first-child:hover img{
+    transform: scale(1.2);
+}
+.hero .gallerrry> div:nth-last-of-type(2){
+    position: relative;
+    overflow: hidden;
+}
+.hero .gallerrry> div:nth-of-type(2) img{
+   width: 100%; 
+   height: auto;
+   transition: .6s ease-in;
+}
+.hero .gallerrry> div:nth-of-type(2)::after{
+content: "Organic food";
+position: absolute;
+top: 55%;
+left: 10px;
+    width: 70px;
+   color: white;
+   font-size: 35px;
+  font-weight: 700;
+}
+.hero .gallerrry> div:nth-of-type(3) .divone {
+    position: relative;
+    overflow: hidden;
+}
+.hero .gallerrry> div:nth-of-type(3) .divone:hover .imgone{
+    transform: scale(1.2);
+}
+.hero .gallerrry> div:nth-of-type(3) .imgone{
+   width: 100%;
+   transition: .6s ease-in;
+   display: block;
+}
+.hero .gallerrry > div:nth-of-type(3)  .imgtwo{
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+     transition: .6s ease-in;
+}
+.hero .gallerrry> div:nth-of-type(3) .divtwo {
+    position: relative;
+    overflow: hidden;
+}
+}
+@media (max-width:375px) {
+.hero  h1{
+font-weight: 200;
+font-style: normal;
+font-size: 100px;
+margin-left: 20px;
+}  
+.hero .gallerrry> div:nth-of-type(2)::after{
+content: "Organic food";
+position: absolute;
+top: 48%;
+left: 10px;
+    width: 70px;
+   color: white;
+   font-size: 35px;
+  font-weight: 700;
+}
+}
+@media (max-width:250px) {
+.hero h1 {
+font-weight: 200;
+font-style: normal;
+font-size: 80px;
+position: relative;
+left: -70px;
+}   
+}
+/* ==========================(end media)================== */
+/* end hero */
+
+/* ======================================================== */
+
+/* st colors */
+.colorss{
+    animation: anmi 1.5s linear forwards;
+    animation-timeline: view();
+    animation-range: entry;
+}
+@keyframes anmi {
+  15%{
+    opacity: 0;
+  }  
+  100%{
+    opacity: 1;
+  }
+}
+ .colorss div{
+display: flex;
+margin: 250px 0 150px  80px;
+width: 100%;
+ }
+ .colorss div img{
+    display: flex;
+    width: 50%;
+ }
+ .colorss div p{
+    width: 35%;
+    font-size: 60px;
+    position: relative;
+    left: -100px;
+    .playwrite-dk-uloopet-guides-regular {
+  font-family: "Playwrite DK Uloopet Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+    font-family: 'Didot','Playfair Display','Bodoni',serif;
+    padding-top: 20px;
+    font-style: italic;
+    color: rgb(251, 251, 92);
+    line-height: 90px;
+ }
+ .colorss div p .four{
+color: rgb(193, 30, 85);
+ }
+  .colorss div p  .one{
+    color: rgb(70, 183, 70);
+  }
+.colorss div p .two{
+    color:orange ;
+}
+ .colorss div p .three{
+    color: rgb(77, 145, 172);
+ }
+ /* ====================(start media)====================== */
+ @media  (max-width:1116px) {
+.colorss div img {
+    display: block;
+width: 65%;
+/* margin-left: 0.5%; */
+}
+}
+@media  (max-width:990px) {
+.colorss div img {
+    display: block;
+width: 70%;
+margin-left: 5%;
+}
+.colorss div {
+display: flex;
+flex-direction: column;
+}   
+.colorss div p {
+line-height: 100px;
+font-size: 50px;
+margin-left: 240px;
+font-weight: 900;
+}
+} 
+@media (max-width:760px) {
+.colorss{
+  margin-top: 500px;  
+}   
+.colorss div p {
+width: 90%;
+transform: translateX(-110px);
+} 
+}
+@media  (max-width:480px) { 
+.colorss div p  {
+line-height: 40px;
+font-size: 70px;
+margin-left: 150px;
+font-weight: 500;
+width: 70%;
+transform: translateX(-90px);
+}
+.colorss div p span{
+    font-size: 60px;
+    font-weight: 500;
+line-height: 70px;
+}
+.colorss{
+    margin-top: 1900px;
+}
+.colorss div img{
+    width: 85%;
+   transform: translateX(-60px);
+}
+}
+@media  (max-width:375px) { 
+.colorss div img {
+display: block;
+width: 90%;
+margin-left:0;
+margin-right: 30px;
+transform: translateX(-50px);
+}
+.colorss div p  {
+/* background-color: brown; */
+width: 100%;
+transform: translateX(-120px);
+
+}
+.colorss{
+    margin-top: 1600px;
+}
+}
+/* @media  (max-width:990px) {  */
+/* ====================(end media)====================== */
+/* end colors */
+/* ===================================================== */
+
+ /* st services */
+section .services {
+display: flex;
+flex-direction: column;
+align-items: center;    
+gap: 15px;
+/* background-color: brown; */
+margin-top: 40px;
+margin-bottom: 60px;
+}
+section .services h2{
+    font-size: 39px;
+    font-weight: 800;
+}
+section .services h2 span{
+    display: inline-block;
+    font-weight:normal;
+    font-size: 30px;
+    font-family: 'Didot','Playfair Display','Bodoni',serif;
+    letter-spacing: 8px;
+     position: relative;
+     top: -5px;
+     left: 3px;
+}
+section .services p{
+    width: 480px;
+    text-align: center;
+    opacity: 0.3;
+    font-size: 14px;
+}
+section .icons{
+    /* background-color: chartreuse; */
+width: 85%;
+margin: 10px auto;
+display: flex;
+justify-content: space-around;
+}
+section .icons .img img{
+    width: 40px;
+    margin-left: 38px;
+}
+section .icons .img p{
+    font-size: 14px;
+    opacity: 0.9;
+    margin-right: 60px;
+    position: relative;
+    right: -15px;
+}
+.servicess2{
+    opacity: 0;
+    transform: translateX(-20%);
+    animation: seranmi linear forwards;
+    animation-timeline: view();
+    animation-range: entry;
+}
+@keyframes seranmi {
+  100%{
+    opacity: 1;
+     transform: translateX(0);
+  }  
+}
+/* =========================(start media)================= */
+@media  (max-width:990px) {
+section .icons {
+    width: 70%;
+    display: flex;
+    /* justify-content: space-around; */
+    gap: 60px;
+    flex-wrap: wrap;
+}
+}
+@media  (max-width:809px) {
+section .icons {
+    width: 80%;
+    display: flex;
+    /* justify-content: space-around; */
+    gap: 60px;
+    flex-wrap: wrap;
+}
+}
+@media  (max-width:760px) {
+section .icons {
+    width: 90%;
+}
+}
+@media (max-width:480px) {
+section .icons .img #imgveg{
+margin-right: -40px;
+transform: translateX(20px);
+}
+section .icons #lasticon {
+transform: translateX(-25px);
+}
+section .services{
+    text-align: center;
+}
+}
+@media (max-width:375px) {
+  section .services h2 {
+    position: relative;
+    left: -10px;
+  }
+section .services p{
+font-size: 12px;
+display: flex;
+flex-direction: column;
+flex-wrap: wrap;
+width: 90%;
+}
+}
+/* ===========================(end media)================ */
+ /* end servicess */
+/* =================================================== */
+
+ /* st progress */
+section .services-2{
+    margin-top: 200px ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+section .services-2 h2{
+   font-size: 39px;
+    font-weight: 800; 
+}
+section .services-2 h2 span{
+    display: inline-block;
+    font-weight:normal;
+    font-size: 30px;
+    font-family: 'Didot','Playfair Display','Bodoni',serif;
+    letter-spacing: 8px;
+     position: relative;
+     top: -5px;
+     left: 3px;
+}
+section .services-2 p{
+    /* background-color: aqua; */
+    width: 480px;
+    text-align: center;
+    opacity: 0.3;
+    font-size: 14px;
+    margin-bottom: 60px;
+}
+section .progress .prog{
+    display: flex;
+    gap: 30px;
+}
+section .progress .prog div
+{
+    margin-right: 20px;
+}
+section .progress .prog div b{
+    font-size: 39px;
+    font-weight: 750; 
+    opacity: 0.8;
+    position: relative;
+    right: 10px;
+}
+section .progress .prog div p{
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+section .progress .prog img{
+width: 50px;
+height: 60px;
+}
+section .progress{
+    display: flex;
+    justify-content: space-evenly;
+}
+/* =======================(start media)====================== */
+@media (max-width:990px) {
+section .progress {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    width: 50%;
+    margin: 30px auto;
+}
+}
+@media (max-width:809px)
+{
+    section .progress {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    width: 80%;
+    margin: 30px auto;
+}
+}
+@media (max-width:375px)
+{
+ section .services-2 p{
+     width: 300px;
+     font-size: 14px;
+     opacity: 0.7;
+} 
+section .progress {
+     display: flex;
+    flex-wrap: wrap;
+    gap: 0px;
+    /* align-items: center; */
+    margin: 0 auto;
+    /* transform: translateX(-30px); */
+}
+section .progress .prog{
+     display: flex;
+     gap :30px;
+}
+section .services-2 h2 {
+transform: translateX(10px);
+}
+}
+ /* end of progress */
+/* =======================(end media)====================== */
+
+/* ======================================================== */
+
+ /* st gallery-2 */
+ .gal{
+    margin-top: 180px;
+    width: 100%;
+
+ }
+ .gal .gallery-2{
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 1px;
+    width: 100%;
+
+}
+section .gallery-2 div{
+    width:25%;
+    height :250px;
+    position: relative;
+    overflow: hidden;
+}
+section .gallery-2 div img{
+padding: 0;
+margin: 0;
+object-fit:cover;
+width: 100%;
+height: 100%;
+transition: 1s ease-in;
+}
+section .gallery-2 div:hover img{
+ transform: scale(1.2);
+}
+section .gallery-2 div::after{
+    content: "TESTY JAM";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.712);
+    display: block;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     opacity: 0;
+     transition: 0.5s;
+}
+section .gallery-2 div:hover::after{
+    opacity: 1;
+}
+section .gallery-2 div:nth-of-type(2)::after{
+    content: "CRISTMAS SWEET";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.712);
+    display: block;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     opacity: 0;
+     transition: 0.5s;
+}
+section .gallery-2 div:nth-of-type(2):hover::after{
+    opacity: 1;
+}
+section .gallery-2 div:nth-of-type(3)::after{
+    content: "AWASOME DISHS";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.712);
+    display: block;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     opacity: 0;
+     transition: 0.5s;
+}
+section .gallery-2 div:nth-of-type(3):hover::after{
+    opacity: 1;
+}
+section .gallery-2 div:nth-of-type(4)::after{
+    content: "TASTY DESSERT";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.712);
+    display: block;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     opacity: 0;
+     transition: 0.5s;
+}
+section .gallery-2 div:nth-of-type(4):hover::after{
+    opacity: 1;
+}
+section .gallery-2 div:nth-of-type(5)::after{
+    content: "NUTS";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.712);
+    display: block;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     opacity: 0;
+     transition: 0.5s;
+}
+section .gallery-2 div:nth-of-type(5):hover::after{
+    opacity: 1;
+}
+section .gallery-2 div:nth-of-type(6)::after{
+    content: "JAM";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.712);
+    display: block;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     opacity: 0;
+     transition: 0.5s;
+}
+section .gallery-2 div:nth-of-type(6):hover::after{
+    opacity: 1;
+}
+section .gallery-2 div:nth-of-type(7)::after{
+    content: "HONEY";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.712);
+    display: block;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     opacity: 0;
+     transition: 0.5s;
+}
+section .gallery-2 div:nth-of-type(7):hover::after{
+    opacity: 1;
+}
+section .gallery-2 div:nth-of-type(8)::after{
+    content: "BREAD";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.712);
+    display: block;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     opacity: 0;
+     transition: 0.5s;
+}
+section .gallery-2 div:nth-of-type(8):hover::after{
+    opacity: 1;
+}
+/* ====================(start media)====================== */
+@media  (max-width:990px) {
+section .gallery-2 div {
+ width:33.33% ;
+} 
+}
+@media  (max-width:974px) {
+section .gallery-2 div {
+ width:33.33% ;
+} 
+}
+@media  (max-width:965px) {
+section .gallery-2 div {
+ width:33.33% ;
+} 
+}
+@media  (max-width:962px) {
+section .gallery-2 div {
+ width:33.33% ;
+} 
+}
+@media  (max-width:480px){
+section .gallery-2 div {
+ width:50%;
+} 
+}
+@media  (max-width:480px){
+section .gallery-2 div {
+ width:100%;
+} 
+}
+/* ====================(end media)====================== */
+ /* end gallery-2 */
+/* ======================================================= */
+
+/* st people says */
+.people{
+    width: 100%;
+    height: 100vh;
+    background: url("../imgs/images/bg_2.jpg") center no-repeat fixed;
+    background-size: cover;
+}
+.people .text{
+text-align: center; 
+color: white;
+padding-top: 100px;
+}
+.people .text h2{
+    font-weight: 900;
+    font-size: 35px;
+    word-spacing: 3px;
+    margin-bottom: 20px;
+    opacity: 0;
+    transform: scale(0);
+    animation: opicityanmi linear forwards;
+    animation-timeline: view();
+    animation-range: cover;
+}
+@keyframes  opicityanmi {
+  100%{
+    opacity: 1;
+    transform: scale(1);
+   } 
+}
+.people .text h2 span{
+    font-size: 35px;
+    font-weight: 100;
+}
+.people .text  p{
+    width: 40%;
+   margin: 0 auto;
+    opacity: 0.7;
+    font-size: 14px;
+    line-height: 25px;
+}
+.people .all{
+width: 75%;
+margin: 0px auto;
+color: white;
+}
+.people .all p{
+    font-size: 20px;
+    font-style: italic;
+    line-height: 30px;
+}
+.people .all .ava{
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+}
+.people .all .ava p{
+    margin-top: 18px;
+}
+.people .all::before{
+    content: " '' ";
+    display: flex;
+    font-weight: 900;
+    font-size: 50px;
+    color: yellow;
+    transform: translate(-30px,50px);    
+}
+@media (max-width:760px) {
+.people .text{
+    padding: 15px;
+}
+.people .text p{
+    width: 80%;
+}
+.people .all{
+transform: translateY(-40px);
+}
+.people .ava img{
+    width: 70px;
+}
+}
+@media (max-width:480px) {
+.people .text{
+padding-top: 20px;
+}
+.people .text h2 span{
+    font-size: 20px;
+}
+.people .text h2{
+    font-weight: 900;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+.people .all p{
+    font-size: 15px;
+    line-height: 25px;
+}
+.people .all .ava img{
+    width: 80px;
+}
+}
+@media (max-width:375px) {
+.people .text{
+padding-top: 10px;
+transform: translateX(-50px);
+}  
+.people .text h2 {
+font-weight: 500;
+font-size: 25px;
+width: 130%;
+transform: translateX(-10px);
+}
+.people .text p {
+width: 70%;
+margin-left: 90px;
+}
+.people .all{
+    transform: translateY(-100px);
+}
+.people .all p{
+font-size: 14px;
+}
+.people .ava img{
+    width: 90px;
+}
+}
+@media (max-width:334px) {
+.people .all p{
+transform: translateY(-20px);
+font-size: 12px;
+}
+}
+/*================ end media=============== */
+/* end people says */
+/* ================================================ */
+
+ /* st plog */
+.section-plog{
+    margin-top: 120px;
+     opacity: 0;
+     transform: scale(0.7);
+    animation: flipanmi linear forwards;
+    animation-timeline: view();
+    animation-range: entry;
+}
+@keyframes flipanmi {
+    100%{
+   opacity: 1;
+     transform: scale(1);
+    } 
+}
+.section-plog .text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.section-plog .text h2{
+   font-size: 39px;
+    font-weight: 800; 
+}
+.section-plog .text h2 span{
+    display: inline-block;
+    font-weight:normal;
+    font-size: 30px;
+    font-family: 'Didot','Playfair Display','Bodoni',serif;
+    letter-spacing: 8px;
+     position: relative;
+     top: -5px;
+     left: 3px; 
+}
+.section-plog .text p{
+    width: 480px;
+    text-align: center;
+    opacity: 0.3;
+    font-size: 14px;
+    margin-bottom: 60px;
+}
+.section-plog .plog{
+    width: 100%;
+}
+.section-plog .plog div{
+    width: 370px;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+     
+}
+.section-plog .plog div img{
+    width: 100%;
+    height: 100%;
+    transition: 0.5s ease-in;
+}
+.section-plog .plog div::after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.464);
+}
+.section-plog .plog div b{
+    display: inline-block;
+    background-color: rgba(255, 255, 0, 0.8);
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+    top: 65%;
+    left: 7px;
+    z-index: 1000;
+    font-size: 24px;
+}
+.section-plog .plog div b small{
+font-size: 12px;
+opacity: 0.9;
+}
+.section-plog .plog div p{
+    color: yellow;
+    font-weight: normal;
+    font-size: 10px;
+    position: absolute;
+     top: 85%;
+    left: 7px;
+    z-index: 1000;
+}
+.section-plog .plog div h3{
+
+    color: white;
+    position: absolute;
+     top: 90%;
+    left: 5px;
+    z-index: 1000;
+}
+.section-plog .plog div:hover img{
+    transform: scale(1.2);
+}
+.section-plog .plog {
+
+    width: 85%;
+    margin: 20px auto;
+    display: flex;
+    gap: 15px;
+}
+/* ==========================(start media)=================*/
+@media (max-width:1116px) {
+.section-plog .plog div{
+    width: 370px;
+    height: 350px;
+}
+.section-plog .plog div p{
+    color: yellow;
+    font-weight: normal;
+    font-size: 10px;
+    position: absolute;
+     top: 83%;
+    left: 7px;
+    z-index: 1000;
+}
+.section-plog .plog div h3{
+    color: white;
+    position: absolute;
+     top: 88%;
+    left: 5px;
+    z-index: 1000;
+}
+.section-plog .plog div b{
+ position: absolute;
+    top: 63%;
+    left: 7px;
+}
+}
+@media (max-width:990px) {
+.section-plog .plog {
+    width: 85%;
+    margin: 20px 120px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+}
+@media (max-width:903px) {
+.section-plog .plog div{
+   width: 330px;
+}
+}
+@media (max-width:809px) {
+.section-plog .plog div{
+   width: 300px;
+}
+}
+@media (max-width:760px) {
+.section-plog .plog div{
+   transform: translateX(-50px);
+}
+}
+@media (max-width:375px) {
+.section-plog .text p {
+    width: 95%;
+}
+.section-plog .plog {
+margin: 20px 90px;
+}
+}
+/* ==========================(end media)=================*/   
+/* end plog */
+/*===============================================*/
+
+ /* st prog_icon */
+.prog-icons{
+display: flex;
+justify-content: center;
+gap: 90px;
+width: 90%;
+margin: 140px auto;
+}
+/* ==========================(start media)=================*/
+@media (max-width:1116px) {
+  .prog-icons{
+    display: flex;
+justify-content: center;
+gap: 35px;
+width: 60%;  
+}
+}
+@media (max-width:990px) {
+#lastimg{
+display: none;
+}
+.prog-icons{
+display: flex;
+justify-content: center;
+/* transform: translateX(75px); */
+}
+}
+@media (max-width:974px) {
+#lastimg{
+    display: none;
+}
+.prog-icons{
+ margin: 120px auto;
+}
+}   
+@media (max-width:809px) {
+#lastimg{
+display: none;
+} 
+.prog-icons{
+ margin: 120px auto;
+}
+}
+@media (max-width:760px) {
+.prog-icons div:nth-last-of-type{
+display: none;
+} 
+.prog-icons{
+    width: 90%;
+    display: flex;
+    gap: 50px;
+}
+}
+@media(max-width:480px){
+.prog-icons  div .n-icon{
+display: none;
+}  
+.prog-icons  div:first-of-type img{
+transform: translateX(60px);
+width: 300px;
+} 
+}
+/* =========================(end media)=================== */
+ /* end prog_icon */
+/* ======================================================== */
+
+ /* st perfect */
+.perfect{
+    margin-top: 80px;
+    width: 100%;
+    height: 120vh;
+    background: url(../imgs/images/bg_3.jpg) center no-repeat fixed;
+    background-size: cover;
+color: white;
+ }
+.perfect >.text{
+    width: 60%;
+    padding: 100px 80px;
+    font-size: 13px;
+    animation: slide linear forwards;
+    animation-timeline:view();
+    animation-range:entry;
+     opacity: 0;
+    transform: translateX(20%);
+}
+@keyframes slide{
+   100%{
+    opacity: 1;
+    transform: translateX(0);
+   }
+}
+.perfect .text h2{
+    font-weight: 900;
+    font-size: 30px;
+}
+.perfect .text span{
+    font-weight:normal;
+    font-size: 23px;
+    font-family: 'Didot','Playfair Display','Bodoni',serif;
+    letter-spacing: 8px;
+}
+.perfect .text p{
+margin-top: 30px;
+line-height: 25px;
+font-size: 18px;
+}
+.perfect .text button{
+    display: block;
+    background-color: yellow;
+    width: 120px;
+    height: 40px;
+    border: none;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 15px;
+}
+.perfect .text button a{
+    color: black;
+    opacity: 0.6;
+    font-size: 11px;
+    font-weight: 580;
+}
+.perfect .text button:hover{
+    background-color: transparent;
+    border: 2px solid yellow;
+}
+.perfect .parent{
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 70px auto;
+    transform: translateX(50px);
+    /* background-color: brown; */
+}
+.perfect .parent .img{
+    width: 230px;
+    height: 190px;
+    overflow: hidden;
+}
+.perfect .parent .img img{
+width: 100%;
+height: 100%;
+margin: 0;
+transition: 0.7s ease-in;
+object-fit: cover;
+}
+.perfect .parent .img:hover img{
+    transform: scale(1.2);
+}
+.perfect .parent .img.none1{
+display: none;
+}
+.perfect .parent .text{
+     width: 230px;
+    height: 190px;
+    background-color: white;
+    color: black;
+    padding: 0;
+    position: relative;
+}
+.perfect .parent .text.none1{
+    display: none;
+}
+.perfect .parent .img-hidden{
+    display: none;
+}
+.perfect .parent .text h3{
+    font-size: 14px;
+    font-weight: 500;
+    padding: 40px 30px;
+}
+.perfect .parent .text h3:hover{
+    color: yellow;
+}
+.perfect .parent .text p{
+font-size: 12px;
+position: absolute;
+top: 30%;
+left: 10%;
+opacity: 0.5;
+}
+.perfect .parent .text.text4 p{
+position: absolute;
+top: 40%;
+left: 10%;
+}
+/* ====================(start media)====================== */
+@media (max-width:1116px) {
+.perfect .parent  {
+width: 90%;
+}
+}
+@media  (max-width:990px) {
+.perfect .parent {
+margin: 0 auto ;
+margin-bottom: 90px;
+}
+.perfect .parent {
+    width: 70%;
+}
+.perfect .parent .img{
+    width: 300px;
+}
+.perfect .parent .img.none2{
+    display: none;
+}
+.perfect .parent .img.none1{
+    display: flex;
+}
+.perfect .parent .text{
+     width: 300px;
+}
+.perfect .parent .text.none2{
+display: none;
+}
+.perfect .parent .text.none1{
+display: flex;
+}
+}  
+
+@media  (max-width:809px) {
+.perfect .parent{
+    width: 80%;
+}
+}
+@media  (max-width:760px) {
+.perfect .parent  {
+   margin-top: 30px;     
+}
+
+}
+@media  (max-width:840px) {
+.perfect >.text{
+    width: 60%;
+    padding: 30px 10px;
+}
+.perfect .parent .img {
+        width: 300px;
+        height: 200px;
+}
+.perfect .parent {
+    margin: 0 auto;
+    width: 90%;
+    transform: translateX(-3px);
+}
+.perfect .parent .text , img{
+    width:100% ;
+}
+.perfect .parent .img,img.diss,.img.none1
+{
+width:100% ;
+}
+}
+@media (max-width:480px) {
+.perfect .text p ,span{
+    font-size: 14px;
+} 
+}
+@media (max-width:375px) {
+.perfect .text p{
+    font-size: 14px;
+    width: 100%;
+}    
+.perfect .parent  {
+transform: translateY(420px);
+width: 90%;
+}    
+.perfect .parent .text , img{
+    width:100% ;
+}
+.perfect .parent .img,img.diss,.img.none1
+{
+width:100% ;
+}
+.perfect .parent .img,.text {
+ width: 100%;
+height: 200px;
+transform: translateX(-0px);
+}
+}
+/* end perfect */
+/* ====================(end media)====================== */
+/* ===================================================== */
+/* st tastycakes */
+.tastycake{
+    width: 100%;
+    height: 90vh;
+    margin: 300px 0 100px 0;
+    background: url(../imgs/images/banner_bg_2.png)  no-repeat;
+    background-position: 100%;
+    background-size: 75%;
+    object-fit: contain;
+}
+.tastycake div{
+display: flex;
+align-items: center;
+height: 280px;
+}
+.tastycake div img{
+    width: 170px;
+    position: relative;
+    top: 65px;
+    left: 35%;
+transform: scale(0.5);
+opacity: 0.4;
+animation: tastyanmi linear forwards;
+animation-timeline: view();
+animation-range: entry;
+}
+@keyframes tastyanmi {
+  100%{
+    transform: scale(1);
+    opacity: 1;
+  }  
+}
+.tastycake div h2{
+font-family:  'Didot','Playfair Display','Bodoni',serif;
+font-weight: 800;
+  font-style: italic; 
+  font-size: 150px;
+  color: rgb(217, 191, 160);
+  position: relative;
+  left: 90px;
+  top: 120px;
+}
+/* =======================(start media)====================== */
+@media  (max-width:1116px) {
+.tastycake div img {
+    width: 130px;
+    position: relative;
+    top: 30px;
+    left: 35%;
+}
+}
+@media  (max-width:990px) {
+.tastycake{
+    margin-top: 600px ;
+}    
+.tastycake div h2 {
+position: relative;
+top: 120px;
+left: 40px;
+}
+.tastycake div img {
+width: 150px;
+}
+.tastycake div img {
+position: relative;
+top: 20px;
+left: 25%;
+}
+}
+ @media  (max-width:809px) {
+.tastycake div img {
+  width: 90px;
+}
+ }
+@media  (max-width:760px) {
+.tastycake {
+margin: 1200px 0 200px 0;
+}
+}
+ @media  (max-width:479px) {
+.tastycake {
+margin: 1350px 0 150px 0;
+} 
+.tastycake div h2 {
+font-size: 70px;
+font-weight: 600;
+}
+.tastycake div img{
+    width: 80px;
+    position: relative;
+    left: 25%;
+    top: 90px;
+}
+} 
+@media (max-width:375px){
+.tastycake {
+  margin: 1550px 0 0 0;  
+}
+.tastycake div img{
+   width: 60px; 
+}
+}
+@media (max-width:334px){
+.tastycake div img {
+width: 49px;
+position: relative;
+left: 20%;
+}
+.tastycake div h2{
+    font-weight: 400;
+    font-size: 60px;
+}
+}
+/* =======================(end media)====================== */
+/* end tasty cakes */
+/* ======================================================== */
+
+/* st location */
+.location{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+.location .left{
+background-color: rgb(31, 28, 28);
+width: 50%;
+color: white;
+}
+.location .left .about{
+    /* width: 70%; */
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 90px;
+}
+.location .left .about img{
+    width: 130px;
+    height: 150px;
+    margin-right: 40px;
+}
+.location .left .about .list1 ,.list2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-transform: uppercase;
+    font-size: 14px;
+    cursor: pointer;
+}
+.location .left .about .list1  li:nth-of-type(1){
+    border-bottom: 1px yellow solid;
+    width: 45px;
+    /* transform: translateX(100%); */
+}
+.location .left .about .list1  li:nth-of-type(2){
+opacity: 0.7;
+}
+.location .left .about .list1  li:nth-of-type(2):hover{
+    opacity: 1;
+     border-bottom: 1px yellow solid;
+    width: 47px;
+}
+.location .left .about .list1  li:nth-of-type(3){
+opacity: 0.7;
+}
+.location .left .about .list1  li:nth-of-type(3):hover{
+    opacity: 1;
+     border-bottom: 1px yellow solid;
+    width: 60px;
+}
+.location .left .about .list1  li:nth-of-type(4){
+opacity: 0.7;
+}
+.location .left .about .list1  li:nth-of-type(4):hover{
+    opacity: 1;
+     border-bottom: 1px yellow solid;
+    width: 40px;
+}
+.location .left .about .list1  li:nth-of-type(5){
+opacity: 0.7;
+}
+.location .left .about .list1  li:nth-of-type(5):hover{
+    opacity: 1;
+     border-bottom: 1px yellow solid;
+    width: 40px;
+}
+.location .left .about .list1  li:nth-of-type(6){
+opacity: 0.7;
+}
+.location .left .about .list1  li:nth-of-type(6):hover{
+    opacity: 1;
+     border-bottom: 1px yellow solid;
+    width: 65px;
+}
+.location .left .about .list2  li:nth-of-type(1){
+    opacity: 0.7;
+}
+.location .left .about .list2  li:nth-of-type(1):hover{
+    opacity: 1;
+    border-bottom: 1px yellow solid;
+    width: 65px;
+}
+.location .left .about .list2  li:nth-of-type(2){
+    opacity: 0.7;
+}
+.location .left .about .list2  li:nth-of-type(2):hover{
+    opacity: 1;
+    border-bottom: 1px yellow solid;
+    width: 164px;
+}
+.location .left .about .list2  li:nth-of-type(3){
+    opacity: 0.7;
+}
+.location .left .about .list2  li:nth-of-type(3):hover{
+    opacity: 1;
+    border-bottom: 1px yellow solid;
+    width: 90px;
+}
+.location .left .about .list2  li:nth-of-type(4){
+    opacity: 0.7;
+}
+.location .left .about .list2  li:nth-of-type(4):hover{
+    opacity: 1;
+    border-bottom: 1px yellow solid;
+    width: 50px;
+}
+.location .left .about .list2  li:nth-of-type(5){
+    opacity: 0.7;
+}
+.location .left .about .list2  li:nth-of-type(5):hover{
+    opacity: 1;
+    border-bottom: 1px yellow solid;
+    width: 120px;
+}
+.location .left .about .list2  li:nth-of-type(6){
+    opacity: 0.7;
+}
+.location .left .about .list2  li:nth-of-type(6):hover{
+    opacity: 1;
+    border-bottom: 1px yellow solid;
+    width: 120px;
+}
+.location .left .contact{
+    padding-top: 90px;
+    display: flex;
+   justify-content: center;
+   gap: 30px;
+}
+.location .left .contact .one{
+margin-right: 60px;
+line-height: 25px;
+}
+.location .left .contact .one p{
+color: yellow;
+}
+.location .left .contact .one a{
+color: white;
+text-decoration: underline;
+}   
+.location .left .contact .two{
+margin-right: 60px;
+line-height: 25px;
+}
+.location .left .contact .two p{
+color: yellow;
+} 
+.location .left .contact .three{
+    margin-top: 30px;
+    opacity: 0.7;
+}
+.location hr{
+    margin: 40px auto;
+    width: 600px;
+    opacity: 0.3;
+}
+.location .text{
+    margin-top: 60px;
+    display: flex;
+    justify-content: center; 
+   gap: 200px;
+   font-size: 14px;
+   opacity: 0.7;
+}
+.location .text p:nth-of-type(1){
+    margin-left: 60px;
+}
+.location .text p:nth-of-type(1) span{
+    color: rgba(0, 128, 0, 0.831);
+}
+.location .right{
+   width: 50%;
+   background: url("../imgs/images/location.png");
+   overflow: hidden;
+   position: relative;
+}
+.location .right::after{
+content: "";
+background-color: rgba(0, 0, 0, 0.636);
+width: 100%;
+height: 100%;
+position: absolute;
+top: 0;
+left: 0;
+}
+.location .right img{
+position: relative;
+top: 45%;
+left: 40%;
+width: 70px;
+z-index: 1000;
+}
+/* ===================start media==================== */
+@media (max-width:990px) {
+.location .left {
+width: 700px;
+} 
+.location .left .contact{
+    padding-top: 90px;
+    display: flex;
+   justify-content: center;
+   gap: 0px;
+}
+.location .left .about{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 90px;
+}
+}
+@media (max-width:760px) {
+.location .left .about{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+} 
+.location .left .about img{
+    width: 90px;
+    height: 100px;
+    margin-right: 0px;
+}
+.location .left{
+    width: 100%;
+}
+.location .right{
+    display: none;
+}
+.location .text{
+    transform: translateX(-10px);
+}
+}
+@media (max-width:480px){
+.location .right{
+   display: none;
+}
+.location .left{
+width: 100%;
+}
+.location .text  {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    opacity: 0.7;
+    transform: translateX(-50px);
+}
+.location .text p:last-child{
+    transform: translateX(70px);
+}
+.location .contact{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    transform: translateX(20px);
+}
+}
+@media (max-width:375px){
+.location .right{
+   display: none;
+}
+.location .left{
+width: 100%;
+height: 130vh;
+}
+.location .left .contact {
+display: flex;
+flex-direction: column;
+
+}
+.location .text  {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    opacity: 0.7;
+    transform: translateX(-50px);
+}
+.location .text p:last-child{
+    transform: translateX(-40px);
+}
+.location .text p:nth-of-type(2){
+ margin-left: 100px;
+}
+}
+/*=======================end media================ */
+/* end location */
